@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim Check</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Claim Check</h1>
+    <p>A GPT model researches the claim. Then code opens every source again and looks for the quote.</p>
+  </header>
+  <form>
+    <label for="claim">Claim</label>
+    <textarea id="claim" name="claim" rows="2" minlength="8" maxlength="500" required>Lightning never strikes the same place twice.</textarea>
+    <button>Check</button>
+  </form>
+  <p id="state" role="status"></p>
+  <article hidden>
+    <p id="verdict"></p>
+    <p id="summary"></p>
+    <p id="lowered" hidden></p>
+    <ol id="sources"></ol>
+    <footer id="made"></footer>
+  </article>
+</main>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "claim-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks a claim on the web with a GPT model. Code opens every source again and confirms that the quote is really there.",
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai>",
+  "repository": "github:automatio-co/claim-check",
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
